@@ -1,0 +1,27 @@
+# Brand settings used by kit.py (end card, banner, fonts, colours).
+# Copy this file and change the values to make reels for another app.
+app_name: GridSketch
+tagline: Drawing aid for artists
+privacy_line: "No ads  •  No account  •  No data collected"
+cta: "Check bio to download 👆"
+icon: /Users/adityasonawane/Desktop/personal-projects/art/assets/images/app-icon.png
+
+fonts:
+  # Bold brand font for captions, pills, banner, end card
+  brand: /Users/adityasonawane/Desktop/personal-projects/art/node_modules/@expo-google-fonts/outfit/800ExtraBold/Outfit_800ExtraBold.ttf
+  brand_semibold: /Users/adityasonawane/Desktop/personal-projects/art/node_modules/@expo-google-fonts/outfit/600SemiBold/Outfit_600SemiBold.ttf
+  # Approved "aesthetic" pair for meme captions (reel 51)
+  serif_bold_italic: ["/System/Library/Fonts/Supplemental/Baskerville.ttc", 3]
+  serif_semibold: ["/System/Library/Fonts/Supplemental/Baskerville.ttc", 4]
+  clean: ["/System/Library/Fonts/Avenir Next.ttc", 2]
+  emoji: /System/Library/Fonts/Apple Color Emoji.ttc
+
+colors:
+  yellow: [255, 214, 10]
+  ink: [20, 16, 40]
+  red: [228, 32, 44]
+  purple_top: [120, 98, 240]
+  purple_bottom: [48, 34, 160]
+
+output_dir: ~/Downloads
+output_prefix: GridSketch-reel-

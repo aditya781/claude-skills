@@ -1,0 +1,586 @@
+[
+ {
+  "file": "meme/vine_boom.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 1.3,
+  "end": 2.44,
+  "dur": 1.1,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "meme/roblox_oof.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 2.44,
+  "end": 2.99,
+  "dur": 0.53,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "meme/bonk.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 2.99,
+  "end": 3.54,
+  "dur": 0.47,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "meme/ahhh.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 3.54,
+  "end": 4.01,
+  "dur": 0.47,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "meme/bruh.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 4.01,
+  "end": 4.44,
+  "dur": 0.43,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "meme/core.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 4.44,
+  "end": 5.11,
+  "dur": 0.67,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "meme/huh.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 5.11,
+  "end": 5.9,
+  "dur": 0.79,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "meme/taco_bell_bell.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 5.9,
+  "end": 6.8,
+  "dur": 0.9,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "ui/notification.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 9.5,
+  "end": 9.91,
+  "dur": 0.41,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "ui/mouse_click.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 9.91,
+  "end": 10.47,
+  "dur": 0.56,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "ui/keyboard_typing.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 10.47,
+  "end": 10.89,
+  "dur": 0.42,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "ui/toggle.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 10.89,
+  "end": 11.42,
+  "dur": 0.51,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "ui/glitch.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 11.42,
+  "end": 12.07,
+  "dur": 0.65,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "ui/digital_loading.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 12.07,
+  "end": 13.27,
+  "dur": 1.2,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "ui/glitchy_counter.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 13.27,
+  "end": 13.8,
+  "dur": 0.53,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "transition/woosh_1.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 15.05,
+  "end": 15.95,
+  "dur": 0.79,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "transition/woosh_2.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 15.95,
+  "end": 16.48,
+  "dur": 0.52,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "transition/deep_woosh.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 16.48,
+  "end": 17.7,
+  "dur": 1.22,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "transition/camera_shutter.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 17.7,
+  "end": 18.02,
+  "dur": 0.32,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "transition/film_burn.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 18.02,
+  "end": 19.08,
+  "dur": 1.06,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "transition/reverse_playback.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 19.08,
+  "end": 20.0,
+  "dur": 0.92,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cinematic/metallic_rise.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 22.15,
+  "end": 23.18,
+  "dur": 1.03,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cinematic/boom.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 23.18,
+  "end": 24.93,
+  "dur": 1.75,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cinematic/hit.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 24.93,
+  "end": 26.02,
+  "dur": 1.09,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cinematic/remembering_woosh.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 26.02,
+  "end": 28.3,
+  "dur": 2.28,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cinematic/downer.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 28.3,
+  "end": 29.3,
+  "dur": 1.0,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cinematic/heartbeat.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 29.3,
+  "end": 31.95,
+  "dur": 2.65,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "action/brushing.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 33.4,
+  "end": 36.2,
+  "dur": 2.8,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "action/deck_brushing.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 36.2,
+  "end": 37.0,
+  "dur": 0.8,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "action/sponge.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 37.0,
+  "end": 37.75,
+  "dur": 0.75,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "action/boiling_dishes.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 37.75,
+  "end": 39.73,
+  "dur": 1.98,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "action/stir_ice_in_glass.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 39.73,
+  "end": 41.28,
+  "dur": 1.44,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "action/stir_coffee_tea.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 41.28,
+  "end": 42.36,
+  "dur": 1.08,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "action/pouring_water.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 42.36,
+  "end": 43.95,
+  "dur": 1.59,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cartoon/pop.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 45.5,
+  "end": 45.76,
+  "dur": 0.17,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cartoon/running.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 45.76,
+  "end": 47.45,
+  "dur": 1.65,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cartoon/punch.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 47.45,
+  "end": 47.82,
+  "dur": 0.37,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cartoon/womp_womp.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 47.82,
+  "end": 50.2,
+  "dur": 2.38,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cartoon/blinking.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 50.2,
+  "end": 50.7,
+  "dur": 0.44,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cartoon/slide_whistle.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 50.7,
+  "end": 51.72,
+  "dur": 1.02,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "cartoon/boing.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 51.72,
+  "end": 52.95,
+  "dur": 1.23,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "gaming/coin_collect.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 54.44,
+  "end": 55.21,
+  "dur": 0.73,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "gaming/power_up.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 55.21,
+  "end": 55.78,
+  "dur": 0.57,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "gaming/level_up.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 55.78,
+  "end": 56.39,
+  "dur": 0.61,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "gaming/health_low_beeps.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 56.39,
+  "end": 57.74,
+  "dur": 1.35,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "gaming/pixelated_explosion.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 57.74,
+  "end": 59.09,
+  "dur": 1.35,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "gaming/level_complete.wav",
+  "source": "v19_sounds_Your-video-looks-good-but-something-feel.mp4",
+  "start": 59.09,
+  "end": 60.2,
+  "dur": 1.11,
+  "note": "from the Sound Effects 101 soundboard"
+ },
+ {
+  "file": "viral/faah.wav",
+  "source": "v15_sounds_Comment-MP3-to-download-these-viral-soun.mp4",
+  "start": 0.45,
+  "end": 1.45,
+  "dur": 1.0,
+  "note": "overlaps the creator saying \"use to grab attention\" \u2014 not clean"
+ },
+ {
+  "file": "viral/riser.wav",
+  "source": "v15_sounds_Comment-MP3-to-download-these-viral-soun.mp4",
+  "start": 2.85,
+  "end": 3.6,
+  "dur": 0.75,
+  "note": "voice removed with demucs"
+ },
+ {
+  "file": "viral/whoosh.wav",
+  "source": "v15_sounds_Comment-MP3-to-download-these-viral-soun.mp4",
+  "start": 5.25,
+  "end": 5.9,
+  "dur": 0.6,
+  "note": "voice removed with demucs"
+ },
+ {
+  "file": "viral/among_us_reveal.wav",
+  "source": "v15_sounds_Comment-MP3-to-download-these-viral-soun.mp4",
+  "start": 7.95,
+  "end": 9.5,
+  "dur": 1.55,
+  "note": "voice removed with demucs"
+ },
+ {
+  "file": "viral/core.wav",
+  "source": "v15_sounds_Comment-MP3-to-download-these-viral-soun.mp4",
+  "start": 11.3,
+  "end": 12.2,
+  "dur": 0.81,
+  "note": "voice removed with demucs"
+ },
+ {
+  "file": "viral/vine_boom.wav",
+  "source": "v15_sounds_Comment-MP3-to-download-these-viral-soun.mp4",
+  "start": 14.35,
+  "end": 15.2,
+  "dur": 0.85,
+  "note": "voice removed with demucs"
+ },
+ {
+  "file": "textanim/keyboard_typing.wav",
+  "source": "v10_fonts-and-may-be-there-sounds_Save-and-share-for-your-next-reel.mp4",
+  "start": 2.55,
+  "end": 3.5,
+  "dur": 0.86,
+  "note": "paired with CapCut text animation in the reel"
+ },
+ {
+  "file": "textanim/rubber_squeak.wav",
+  "source": "v10_fonts-and-may-be-there-sounds_Save-and-share-for-your-next-reel.mp4",
+  "start": 6.3,
+  "end": 7.05,
+  "dur": 0.64,
+  "note": "paired with CapCut text animation in the reel"
+ },
+ {
+  "file": "textanim/pi_pi_beeps.wav",
+  "source": "v10_fonts-and-may-be-there-sounds_Save-and-share-for-your-next-reel.mp4",
+  "start": 9.9,
+  "end": 10.6,
+  "dur": 0.7,
+  "note": "paired with CapCut text animation in the reel"
+ },
+ {
+  "file": "textanim/glitch.wav",
+  "source": "v10_fonts-and-may-be-there-sounds_Save-and-share-for-your-next-reel.mp4",
+  "start": 13.2,
+  "end": 13.95,
+  "dur": 0.75,
+  "note": "paired with CapCut text animation in the reel"
+ },
+ {
+  "file": "textanim/mechanical_noise.wav",
+  "source": "v12_fonts-and-may-be-there-sounds_Your-text-animations-are-only-half-the-e.mp4",
+  "start": 2.8,
+  "end": 4.6,
+  "dur": 1.8,
+  "note": "voice removed; faint music bed may remain"
+ },
+ {
+  "file": "textanim/shutter_burst.wav",
+  "source": "v12_fonts-and-may-be-there-sounds_Your-text-animations-are-only-half-the-e.mp4",
+  "start": 7.0,
+  "end": 8.2,
+  "dur": 1.2,
+  "note": "voice removed; faint music bed may remain"
+ },
+ {
+  "file": "textanim/scroll_ticks.wav",
+  "source": "v12_fonts-and-may-be-there-sounds_Your-text-animations-are-only-half-the-e.mp4",
+  "start": 10.9,
+  "end": 12.1,
+  "dur": 1.2,
+  "note": "voice removed; faint music bed may remain"
+ },
+ {
+  "file": "textanim/deep_woosh.wav",
+  "source": "v12_fonts-and-may-be-there-sounds_Your-text-animations-are-only-half-the-e.mp4",
+  "start": 15.1,
+  "end": 16.1,
+  "dur": 1.0,
+  "note": "voice removed; faint music bed may remain"
+ },
+ {
+  "file": "motion/vault.wav",
+  "source": "v20_sounds_comment-Sfx-for-all-the-soundsclaude-sfx.mp4",
+  "start": 0.2,
+  "end": 1.45,
+  "dur": 0.99,
+  "note": "AI SFX pack (silence-separated)"
+ },
+ {
+  "file": "motion/whipcut.wav",
+  "source": "v20_sounds_comment-Sfx-for-all-the-soundsclaude-sfx.mp4",
+  "start": 1.65,
+  "end": 2.45,
+  "dur": 0.61,
+  "note": "AI SFX pack (silence-separated)"
+ },
+ {
+  "file": "motion/capture.wav",
+  "source": "v20_sounds_comment-Sfx-for-all-the-soundsclaude-sfx.mp4",
+  "start": 3.05,
+  "end": 3.55,
+  "dur": 0.45,
+  "note": "AI SFX pack (silence-separated)"
+ },
+ {
+  "file": "motion/fracture.wav",
+  "source": "v20_sounds_comment-Sfx-for-all-the-soundsclaude-sfx.mp4",
+  "start": 4.25,
+  "end": 4.85,
+  "dur": 0.37,
+  "note": "AI SFX pack (silence-separated)"
+ },
+ {
+  "file": "motion/datastream.wav",
+  "source": "v20_sounds_comment-Sfx-for-all-the-soundsclaude-sfx.mp4",
+  "start": 5.35,
+  "end": 6.0,
+  "dur": 0.48,
+  "note": "AI SFX pack (silence-separated)"
+ },
+ {
+  "file": "motion/pressure.wav",
+  "source": "v20_sounds_comment-Sfx-for-all-the-soundsclaude-sfx.mp4",
+  "start": 6.8,
+  "end": 8.65,
+  "dur": 1.26,
+  "note": "AI SFX pack (silence-separated)"
+ },
+ {
+  "file": "motion/ascent.wav",
+  "source": "v20_sounds_comment-Sfx-for-all-the-soundsclaude-sfx.mp4",
+  "start": 8.7,
+  "end": 11.45,
+  "dur": 2.61,
+  "note": "AI SFX pack (silence-separated)"
+ },
+ {
+  "file": "music_previews/without_me_eminem.wav",
+  "source": "v18_sounds_Use-these-Trending-Background-Music-and.mp4",
+  "start": 4.5,
+  "end": 7.38,
+  "dur": 2.77,
+  "note": "copyrighted song preview \u2014 pick in Instagram, do not bake in"
+ },
+ {
+  "file": "music_previews/gone_gone_thank_you_tyler.wav",
+  "source": "v18_sounds_Use-these-Trending-Background-Music-and.mp4",
+  "start": 7.38,
+  "end": 10.26,
+  "dur": 2.78,
+  "note": "copyrighted song preview \u2014 pick in Instagram, do not bake in"
+ },
+ {
+  "file": "music_previews/blade_runner_2049_synthwave_goose.wav",
+  "source": "v18_sounds_Use-these-Trending-Background-Music-and.mp4",
+  "start": 10.26,
+  "end": 13.14,
+  "dur": 2.78,
+  "note": "copyrighted song preview \u2014 pick in Instagram, do not bake in"
+ },
+ {
+  "file": "music_previews/a_good_man_with_a_broken_heart_lovibe.wav",
+  "source": "v18_sounds_Use-these-Trending-Background-Music-and.mp4",
+  "start": 13.14,
+  "end": 16.02,
+  "dur": 2.78,
+  "note": "copyrighted song preview \u2014 pick in Instagram, do not bake in"
+ },
+ {
+  "file": "music_previews/echo_sax_feeling_blue.wav",
+  "source": "v18_sounds_Use-these-Trending-Background-Music-and.mp4",
+  "start": 16.02,
+  "end": 18.9,
+  "dur": 2.78,
+  "note": "copyrighted song preview \u2014 pick in Instagram, do not bake in"
+ }
+]
